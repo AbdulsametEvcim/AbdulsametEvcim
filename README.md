@@ -3,9 +3,8 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Bilgisayar+M%C3%BChendisli%C4%9Fi+%C3%B6%C4%9Frencisiyim;Full-stack+projeler+geli%C5%9Ftiriyorum;Veri+analizi+ve+tahmin+sistemleriyle+ilgileniyorum&font=Fira+Code&center=true&width=520&height=40&duration=3000&pause=1000"/>
+  <img src="https://readme-typing-svg.demolab.com/?lines=Bilgisayar+M%C3%BChendisli%C4%9Fi+%C3%B6%C4%9Frencisiyim;Full-stack+projeler+geli%C5%9Ftiriyorum;Veri+analizi+%26+tahmin+sistemleri&font=Fira+Code&center=true&width=700&height=40&duration=3000&pause=1000"/>
 </div>
-
 <br/>
 
 ## 👋 Hakkımda
