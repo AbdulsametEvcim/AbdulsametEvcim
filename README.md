@@ -11,10 +11,10 @@
 
 Nevşehir Hacı Bektaş Veli Üniversitesi'nde Bilgisayar Mühendisliği okuyan bir öğrenciyim. Full-stack geliştirme ve veri odaklı projeler üretmeyi seviyorum.
 
-- 🔭 Şu an **ASP.NET Core, React ve FastAPI** ile projeler geliştiriyorum
-- 🌱 Kendimi **veri analizi ve tahmin sistemleri** alanında geliştiriyorum
-- 👯 **Takım çalışmasına** ve yeni iş birliklerine açığım
-- 📫 Bana **evcimabdulsamet@gmail.com** adresinden ulaşabilirsiniz
+- 🗄️ Şu an **veri tabanı ve full-stack** teknolojilerle projeler geliştiriyorum
+- 📈 Kendimi **veri analizi ve veri tabanları** alanında geliştiriyorum
+- 🤝 **Kendimi geliştirmeye** ve yeni iş birliklerine açığım
+- ✉️ Bana **evcimabdulsamet@gmail.com** adresinden ulaşabilirsiniz
 
 <br/>
 
