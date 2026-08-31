@@ -31,12 +31,8 @@ Nevşehir Hacı Bektaş Veli Üniversitesi'nde Bilgisayar Mühendisliği okuyan 
 ## 📊 GitHub İstatistiklerim
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=AbdulsametEvcim&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=58e0c9&icon_color=58a6ff&text_color=c9d1d9"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulsametEvcim&layout=compact&hide_border=true&bg_color=0d1117&title_color=58e0c9&text_color=c9d1d9&langs_count=8"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AbdulsametEvcim&hide_border=true&background=0d1117&stroke=0d1117&ring=58a6ff&fire=58e0c9&currStreakLabel=58e0c9&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=6e7681"/>
+  <img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api?username=AbdulsametEvcim&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=58e0c9&icon_color=58a6ff&text_color=c9d1d9"/>
+  <img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=AbdulsametEvcim&layout=compact&hide_border=true&bg_color=0d1117&title_color=58e0c9&text_color=c9d1d9&langs_count=8"/>
 </div>
 
 ## 📫 İletişim
