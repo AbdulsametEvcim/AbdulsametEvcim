@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Bilgisayar+M%C3%BChendisli%C4%9Fi+%C3%B6%C4%9Frencisiyim;Veri+M%C3%BChendisli%C4%9Fi+ile+ilgileniyorum;Backend+ve+veri+altyap%C4%B1s%C4%B1+%C3%BCzerinde+%C3%A7al%C4%B1%C5%9F%C4%B1yorum&font=Fira+Code&center=true&width=650&height=40&duration=3000&pause=1000"/>
+  <img src="https://readme-typing-svg.demolab.com/?lines=Bilgisayar+M%C3%BChendisli%C4%9Fi+%C3%B6%C4%9Frencisiyim;Veri+M%C3%BChendisli%C4%9Fi+ile+ilgileniyorum;Backend+ve+veri+altyap%C4%B1s%C4%B1+%C3%B6%C4%9Freniyorum&font=Fira+Code&center=true&width=650&height=40&duration=3000&pause=1000"/>
 </div>
 <br/>
 
