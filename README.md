@@ -49,5 +49,5 @@ Nevşehir Hacı Bektaş Veli Üniversitesi'nde Bilgisayar Mühendisliği okuyan 
 <br/>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%"/>
+ <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3c72,50:f7b267,100:ff6b6b&height=120&section=footer" width="100%"/>
 </div>
