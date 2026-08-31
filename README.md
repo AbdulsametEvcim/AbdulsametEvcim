@@ -9,7 +9,7 @@
 
 ## 👋 Hakkımda
 
-Nevşehir Hacı Bektaş Veli Üniversitesi'nde Bilgisayar Mühendisliği okuyan bir öğrenciyim. Full-stack geliştirme ve veri odaklı projeler üretmeyi seviyorum.
+Nevşehir Hacı Bektaş Veli Üniversitesi'nde Bilgisayar Mühendisliği okuyan bir öğrenciyim. Veri odaklı projeler geliştirmeyi ve Full-stack alanında çalışmayı seviyorum.
 
 - 🗄️ Şu an **veri tabanı ve full-stack** teknolojilerle projeler geliştiriyorum
 - 📈 Kendimi **veri analizi ve veri tabanları** alanında geliştiriyorum
