@@ -11,7 +11,7 @@
 
 Nevşehir Hacı Bektaş Veli Üniversitesi'nde Bilgisayar Mühendisliği okuyan bir öğrenciyim. Veri odaklı projeler geliştirmeyi seviyorum ve veri mühendisliği alanında ilerliyorum.
 
-- 🗄️ **SQL, Python ve PostgreSQL** üzerine çalışıyorum
+- 🗄️ **SQL ve Python** üzerine çalışıyorum
 - 📈 Kendimi **veri analizi ve veri tabanları** alanında geliştiriyorum
 - 🤝 **Kendimi geliştirmeye** ve yeni iş birliklerine açığım
 - ✉️ Bana **evcimabdulsamet@gmail.com** adresinden ulaşabilirsiniz
