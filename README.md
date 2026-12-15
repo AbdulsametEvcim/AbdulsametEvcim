@@ -9,7 +9,7 @@
 
 ## 👋 Hakkımda
 
-Nevşehir Hacı Bektaş Veli Üniversitesi'nde Bilgisayar Mühendisliği okuyan bir öğrenciyim. Veri odaklı projeler geliştirmeyi ve Full-stack alanında çalışmayı seviyorum.
+Nevşehir Hacı Bektaş Veli Üniversitesi'nde Bilgisayar Mühendisliği okuyan bir öğrenciyim. Veri odaklı projeler geliştirmeyi seviyorum ve veri mühendisliği alanında ilerliyorum.
 
 - 🗄️ **SQL, Python ve PostgreSQL** üzerine çalışıyorum
 - 📈 Kendimi **veri analizi ve veri tabanları** alanında geliştiriyorum
@@ -22,7 +22,7 @@ Nevşehir Hacı Bektaş Veli Üniversitesi'nde Bilgisayar Mühendisliği okuyan 
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,postgresql,fastapi,react,cs,git,github,vscode&perline=10" />
+    <img src="https://skillicons.dev/icons?i=python,postgresql,fastapi,cs,git,github,vscode&perline=10" />
   </a>
 </div>
 
