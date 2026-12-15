@@ -11,7 +11,7 @@
 
 Nevşehir Hacı Bektaş Veli Üniversitesi'nde Bilgisayar Mühendisliği okuyan bir öğrenciyim. Veri odaklı projeler geliştirmeyi ve Full-stack alanında çalışmayı seviyorum.
 
-- 🗄️ Şu an **veri tabanı ve full-stack** teknolojilerle projeler geliştiriyorum
+- 🗄️ **SQL, Python ve PostgreSQL** üzerine çalışıyorum
 - 📈 Kendimi **veri analizi ve veri tabanları** alanında geliştiriyorum
 - 🤝 **Kendimi geliştirmeye** ve yeni iş birliklerine açığım
 - ✉️ Bana **evcimabdulsamet@gmail.com** adresinden ulaşabilirsiniz
@@ -22,7 +22,7 @@ Nevşehir Hacı Bektaş Veli Üniversitesi'nde Bilgisayar Mühendisliği okuyan 
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,cs,html,css,react,postgresql,git,vscode,visualstudio&perline=10" />
+    <img src="https://skillicons.dev/icons?i=python,postgresql,fastapi,react,cs,git,github,vscode&perline=10" />
   </a>
 </div>
 
