@@ -39,7 +39,7 @@ Nevşehir Hacı Bektaş Veli Üniversitesi'nde Bilgisayar Mühendisliği okuyan 
 ## 📊 GitHub İstatistiklerim
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=AbdulsametEvcim&layout=compact&hide_border=true&bg_color=0d1117&title_color=58e0c9&text_color=c9d1d9&langs_count=8"/>
+    <img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=AbdulsametEvcim&layout=compact&hide_border=true&bg_color=0d1117&title_color=58e0c9&text_color=c9d1d9&langs_count=10"/>
 </div>
 
 <br/>
