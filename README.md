@@ -18,11 +18,19 @@ Nevşehir Hacı Bektaş Veli Üniversitesi'nde Bilgisayar Mühendisliği okuyan 
 
 <br/>
 
+## 🚀 Projeler
+
+| Proje | Açıklama | Teknolojiler |
+|---|---|---|
+| [erdemir-proje](https://github.com/AbdulsametEvcim/erdemir-proje) | Erdemir stajımda geliştirdiğim, ham madde stoklarını takip edip tüketim verisinden tükenme tarihini tahmin eden sistem | Python, Pandas, Scikit-learn, FastAPI, PostgreSQL |
+
+<br/>
+
 ## 🛠️ Kullandığım Teknolojiler ve Araçlar
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,postgresql,fastapi,cs,git,github,vscode&perline=10" />
+    <img src="https://skillicons.dev/icons?i=python,postgresql,fastapi,git,github,vscode&perline=10" />
   </a>
 </div>
 
@@ -31,9 +39,10 @@ Nevşehir Hacı Bektaş Veli Üniversitesi'nde Bilgisayar Mühendisliği okuyan 
 ## 📊 GitHub İstatistiklerim
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api?username=AbdulsametEvcim&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=58e0c9&icon_color=58a6ff&text_color=c9d1d9"/>
   <img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=AbdulsametEvcim&layout=compact&hide_border=true&bg_color=0d1117&title_color=58e0c9&text_color=c9d1d9&langs_count=8"/>
 </div>
+
+<br/>
 
 ## 📫 İletişim
 
