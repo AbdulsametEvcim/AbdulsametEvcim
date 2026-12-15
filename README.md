@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6b6b,50:f7b267,100:1e3c72&height=280&section=header&text=Merhaba,%20Ben%20Abdulsamet%20Evcim!&fontSize=42&animation=fadeIn&fontAlignY=38&desc=Veri%20Mühendisliği%20%26%20Backend&descAlignY=51&descAlign=62" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6b6b,50:f7b267,100:1e3c72&height=280&section=header&text=Merhaba,%20Ben%20Abdulsamet%20Evcim!&fontSize=42&animation=fadeIn&fontAlignY=38&desc=Veri%20Mühendisliği%20ve%20Backend&descAlignY=51&descAlign=62" width="100%"/>
 </div>
 
 <div align="center">
