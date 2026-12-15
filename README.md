@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6b6b,50:f7b267,100:1e3c72&height=280&section=header&text=Merhaba,%20Ben%20Abdulsamet%20Evcim!&fontSize=42&animation=fadeIn&fontAlignY=38&desc=Yazılım%20Geliştirici%20&%20Bilgisayar%20Mühendisliği%20Öğrencisi&descAlignY=51&descAlign=62" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6b6b,50:f7b267,100:1e3c72&height=280&section=header&text=Merhaba,%20Ben%20Abdulsamet%20Evcim!&fontSize=42&animation=fadeIn&fontAlignY=38&desc=Yazılım%20Geliştirici&descAlignY=51&descAlign=62" width="100%"/>
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Bilgisayar+M%C3%BChendisli%C4%9Fi+%C3%B6%C4%9Frencisiyim;Veri+M%C3%BChendisli%C4%9Fi+ile+ilgileniyorum;Backend+ve+veri+altyap%C4%B1s%C4%B1+%C3%B6%C4%9Freniyorum&font=Fira+Code&center=true&width=650&height=40&duration=3000&pause=1000"/>
+  <img src="https://readme-typing-svg.demolab.com/?lines=Veri+M%C3%BChendisli%C4%9Fi+ile+ilgileniyorum;Backend+ve+veri+altyap%C4%B1s%C4%B1+%C3%B6%C4%9Freniyorum&font=Fira+Code&center=true&width=650&height=40&duration=3000&pause=1000"/>
 </div>
 <br/>
 
